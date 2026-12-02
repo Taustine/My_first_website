@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+   <head>
+    <style>
+        table {
+            font-family: Arial, sans-serif;
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        td,th{
+            border: 1px solid  grey;
+            text-align: left;
+            padding: 8px;
+        }
+
+        tr:nth-child(even){
+            background-color: grey;
+
+        }
+    </style>
+   </head>
+  <body>
+    <h2 style="font-style: italic; color: red; text-decoration: underline">
+      My First Heading
+    </h2>
+    <p style="color: green">My first paragraph.</p>
+
+    <h1>My first javascript</h1>
+    <p id="demo">Javascript can change the style of an HTML element.</p>
+    <script>
+      function myFunction() {
+        document.getElementById("demo").style.fontSize = "25px";
+        document.getElementById("demo").style.color = "red";
+        document.getElementById("demo").style.backgroundColor = "yellow";
+      }
+    </script>
+    <button type="button" onclick="myFunction()">click Me!</button>
+    <p>Name of Fruits</p>
+    <ul>
+      <li>Bananas</li>
+      <li>Mangoes</li>
+      <li>Guavas</li>
+      <li>Grapes</li>
+    </ul>
+
+    <p>List of numbers</p>
+    <ol>
+      <li>one</li>
+      <li>Two</li>
+      <li>Three</li>
+      <li>Four</li>
+      <li>Five</li>
+    </ol>
+
+    <p>Table of countries</p>
+
+    <table>
+      <tr>
+        <th>Africa</th>
+        <th>Asia</th>
+        <th>North America</th>
+        <th>South America</th>
+      </tr>
+      <tr>
+        <td>Kenya</td>
+        <td>India</td>
+        <td>Canada</td>
+        <td>Brazil</td>
+      </tr>
+      <tr>
+        <td>Nigeria</td>
+        <td>Poland</td>
+        <td>united states</td>
+        <td>Argentina</td>
+      </tr>
+      <tr>
+        <td>Ghana</td>
+        <td>Ireland</td>
+        <td>Alaska
+        <td>Peru</td>
+      </tr>
+    </table>
+
+How to add image
+<img src="images/park 4.jpeg" alt="Beach" style="width: 500px; height: 500px; padding: 10%; border-radius: 50%; object-fit: cover;">
+</body>
+</html>

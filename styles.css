@@ -1,0 +1,108 @@
+/* cool page */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(135deg, #2d980d, #6c66bf);
+  color: white;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background-color: rgb(62, 123, 87);
+  border-radius: 20px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgb(9, 47, 9);
+
+  max-width: 400px;
+}
+
+.Profile-Image {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.profile-name {
+  margin: 0 0 4px 0;
+  font-size: 1.25rem;
+}
+
+.profile-bio {
+  margin: 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.stats-belt {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 100%;
+  background-color: rgb(18, 68, 63);
+  padding: 12px 0;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: black;
+}
+.stat-label {
+  font-size: 0.75rem;
+  color: rgb(65, 168, 168);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/*post-section*/
+
+.post-section {
+  width: 100%;
+  text-align: left;
+  border-top: 1px solid blue;
+  padding-top: 20px;
+}
+
+.section-title {
+  margin: 0 0 15px 0;
+  font-size: 1rem;
+  color: beige;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.post-card {
+  background-color: black;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.post-video {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+.post-caption {
+  margin: 10px 0 0 0;
+  font-size: 0.9rem;
+  color: aquamarine;
+}
